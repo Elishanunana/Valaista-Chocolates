@@ -1,0 +1,110 @@
+/* Working Hours Section */
+.working-hours-background {
+    position: relative;
+    background-image: url('../assets/images/cocoa-farm-background.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.working-hours-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(234, 204, 182, 0.3); 
+    z-index: 1;
+}
+
+.working-hours-section {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    width: 100%;
+    background: rgba(129, 125, 122, 0.5); 
+    -webkit-backdrop-filter: blur(8px); 
+    backdrop-filter: blur(8px); 
+    border-radius: 20px;
+    padding: 3rem;
+    border: 2px solid rgba(210,105,30,0.7); 
+    box-shadow: 0 15px 40px rgba(30,15,5,0.5);
+    color: #4E2A1C; 
+    text-align: center;
+}
+
+.working-hours-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    background: linear-gradient(to right, #2C1810, #8d5126); 
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2); 
+}
+
+.working-hours-section p {
+    font-size: 1rem;
+    color: #3C1F0F; 
+    font-weight: 500;
+}
+
+.hours-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.hours-day {
+    background: rgba(210,105,30,0.4); 
+    border-radius: 15px;
+    padding: 1rem;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(139,69,19,0.5); 
+}
+
+.hours-day:hover {
+    transform: scale(1.05);
+    background: rgba(173, 96, 20, 0.5);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.hours-day .day {
+    font-weight: bold;
+    color: #3C1F0F; 
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hours-day .time {
+    color: #5C2E0A; 
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .hours-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .working-hours-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .working-hours-section {
+        padding: 2rem 1rem;
+    }
+
+    section {
+        scroll-margin-top: 80px; 
+    }
+}

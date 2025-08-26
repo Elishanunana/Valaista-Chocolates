@@ -1,0 +1,28 @@
+project-root/
+├── index.html
+├── assets/
+│   └── images/
+├── css/
+│   ├── styles.css
+│   └── auth.css
+├── js/
+│   ├── auth.js
+│   ├── cart.js
+│   ├── validation.js
+│   └── payment.js
+└── README.md
+
+
+
+/css
+    ├── base.css
+    ├── colors.css
+    ├── navbar.css
+    ├── hero.css
+    ├── products.css
+    ├── footer.css
+    ├── workinghours.css
+    ├── contact.css
+    ├── cart.css
+    ├── modal.css
+    └── notifications.css

@@ -1,0 +1,21 @@
+.navbar {
+    background: var(--gradient-primary);
+    color: var(--white);
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 40px);
+    max-width: 1400px;
+    padding: 1rem 5%;
+    border-radius: 50px;
+    -webkit-box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    -moz-box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Additional navbar styles... */
